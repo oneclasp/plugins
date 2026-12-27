@@ -1,0 +1,23 @@
+{
+  "name": "oneclasp",
+  "version": "1.0.0",
+  "description": "Publish files and pages as links you control: drafts first, live only when you say so.",
+  "author": {
+    "name": "OneClasp",
+    "url": "https://oneclasp.com"
+  },
+  "homepage": "https://oneclasp.com/docs/mcp",
+  "repository": "https://github.com/oneclasp/plugins",
+  "license": "MIT",
+  "keywords": [
+    "publish",
+    "deploy",
+    "client-approval",
+    "share",
+    "mcp"
+  ],
+  "documentationUrl": "https://oneclasp.com/docs/mcp",
+  "supportUrl": "https://oneclasp.com/help",
+  "privacyPolicyUrl": "https://oneclasp.com/legal/privacy",
+  "termsOfServiceUrl": "https://oneclasp.com/legal/terms"
+}

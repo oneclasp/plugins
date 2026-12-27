@@ -1,0 +1,20 @@
+{
+  "name": "oneclasp",
+  "interface": {
+    "displayName": "OneClasp"
+  },
+  "plugins": [
+    {
+      "name": "oneclasp",
+      "source": {
+        "source": "local",
+        "path": "./plugins/oneclasp"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

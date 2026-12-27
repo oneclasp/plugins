@@ -1,0 +1,16 @@
+{
+  "name": "oneclasp",
+  "description": "OneClasp for AI tools",
+  "owner": {
+    "name": "OneClasp",
+    "url": "https://oneclasp.com"
+  },
+  "plugins": [
+    {
+      "name": "oneclasp",
+      "source": "./plugins/oneclasp",
+      "description": "Publish files and pages as links you control: drafts first, live only when you say so.",
+      "category": "productivity"
+    }
+  ]
+}

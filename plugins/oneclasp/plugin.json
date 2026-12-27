@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "oneclasp",
+  "version": "1.0.0",
+  "description": "Publish files and pages as links you control: drafts first, live only when you say so.",
+  "author": {
+    "name": "OneClasp",
+    "url": "https://oneclasp.com"
+  },
+  "homepage": "https://oneclasp.com/docs/mcp",
+  "repository": "https://github.com/oneclasp/plugins",
+  "license": "MIT",
+  "keywords": [
+    "publish",
+    "deploy",
+    "client-approval",
+    "share",
+    "mcp"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "OneClasp",
+        "shortDescription": "Work into links you control",
+        "longDescription": "OneClasp turns a file, a web page or a small site into one link per project. Ask ChatGPT to put something online: it makes a draft that nobody can open, shows you the preview, and publishes when you say so. It can also update a page behind the same link, go back to an earlier version, read how often a link was opened, and draft bio links and client pages with files, choices and approvals.\n\nFor freelancers, studios and agencies of every size. You need a OneClasp account; there is a free plan. ChatGPT only reaches the workspace you choose, with the permissions you approve. It cannot upgrade a plan or pay for anything.",
+        "developerName": "OneClasp",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://oneclasp.com",
+        "supportURL": "https://oneclasp.com/help",
+        "privacyPolicyURL": "https://oneclasp.com/legal/privacy",
+        "termsOfServiceURL": "https://oneclasp.com/legal/terms",
+        "defaultPrompt": [
+          "Put this page online as a draft and show me the preview"
+        ],
+        "brandColor": "#0E2B52",
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

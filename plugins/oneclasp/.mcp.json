@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "oneclasp": {
+      "type": "http",
+      "url": "https://app.oneclasp.com/api/mcp"
+    }
+  }
+}

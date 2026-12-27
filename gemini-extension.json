@@ -1,0 +1,12 @@
+{
+  "name": "oneclasp",
+  "version": "1.0.0",
+  "description": "Publish files and pages as links you control: drafts first, live only when you say so.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "oneclasp": {
+      "url": "https://app.oneclasp.com/api/mcp",
+      "type": "http"
+    }
+  }
+}

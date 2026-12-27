@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.oneclasp/oneclasp",
+  "title": "OneClasp",
+  "description": "Publish files and pages as links you control: drafts first, live only when you say so.",
+  "version": "1.0.0",
+  "websiteUrl": "https://oneclasp.com",
+  "repository": {
+    "url": "https://github.com/oneclasp/plugins",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://oneclasp.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.oneclasp.com/api/mcp"
+    }
+  ]
+}
